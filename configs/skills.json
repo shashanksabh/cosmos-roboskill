@@ -1,0 +1,35 @@
+{
+  "task_success": {
+    "name": "Task Success Detection",
+    "status": "ready",
+    "adapter": "results/roboskill_lora_v1/best",
+    "output_type": "binary"
+  },
+  "past_actions": {
+    "name": "Past Action Recognition",
+    "status": "ready",
+    "adapter": "results/roboskill_past_actions_lora_v1/best",
+    "output_type": "text",
+    "prompt": "Watch the video and describe the action that just happened in one short sentence.\n",
+    "evaluation_file": "results/past_actions_test_comparison.json",
+    "training_history": "results/roboskill_past_actions_lora_v1/training_history.json"
+  },
+  "future_prediction": {
+    "name": "Future Action Prediction",
+    "status": "planned",
+    "adapter": null,
+    "output_type": "text"
+  },
+  "affordances": {
+    "name": "Physical Affordances",
+    "status": "planned",
+    "adapter": null,
+    "output_type": "binary"
+  },
+  "planning": {
+    "name": "Multi-Step Planning",
+    "status": "planned",
+    "adapter": null,
+    "output_type": "text"
+  }
+}
